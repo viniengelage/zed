@@ -1,0 +1,21 @@
+{
+ "data": [
+  {
+   "authors": [
+    "Quary Labs"
+   ],
+   "description": "SQL linting and formatting with sqruff, via the `sqruff lsp` language server.",
+   "download_count": 0,
+   "id": "sqruff",
+   "name": "Sqruff",
+   "provides": [
+    "language-servers"
+   ],
+   "published_at": "2026-11-30T15:05:23Z",
+   "repository": "https://github.com/quarylabs/sqruff",
+   "schema_version": 1,
+   "version": "0.2.0",
+   "wasm_api_version": "0.7.0"
+  }
+ ]
+}

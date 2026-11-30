@@ -1,0 +1,21 @@
+{
+ "data": [
+  {
+   "authors": [
+    "TMS Outsource <hello@tms-outsource.com>"
+   ],
+   "description": "Readable by default: every syntax color, comments included, passes WCAG AA contrast. Dark, Soft and Light variants, safe for colorblind developers.",
+   "download_count": 0,
+   "id": "clearsight-theme",
+   "name": "Clearsight",
+   "provides": [
+    "themes"
+   ],
+   "published_at": "2026-11-30T15:04:29Z",
+   "repository": "https://github.com/tms-outsource/clearsight-vscode",
+   "schema_version": 1,
+   "version": "0.1.0",
+   "wasm_api_version": null
+  }
+ ]
+}

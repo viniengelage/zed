@@ -2,6 +2,23 @@
  "data": [
   {
    "authors": [
+    "WaveCo <https://github.com/BrankoSlavkov>"
+   ],
+   "description": "Dark theme for all the people who love to code in deep dark spaces.",
+   "download_count": 0,
+   "id": "astryx-theme",
+   "name": "Astryx",
+   "provides": [
+    "themes"
+   ],
+   "published_at": "2026-11-30T15:04:25Z",
+   "repository": "https://github.com/BrankoSlavkov/astryx",
+   "schema_version": 1,
+   "version": "0.1.1",
+   "wasm_api_version": null
+  },
+  {
+   "authors": [
     "Astryx"
    ],
    "description": "Dark theme for all the people who love to code in deep dark spaces.",

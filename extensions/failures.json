@@ -181,7 +181,7 @@
  },
  "bloc": {
   "error": "Error: failed to compile extension\n\nCaused by:\n    0: compiling Rust extension\n    1: failed to build extension error: current package believes it's in a workspace when it's not:\n       current:   /home/runner/work/asylum/asylum/upstream-extensions/extensions/bloc/extensions/zed/Cargo.toml\n       workspace: /home/runner/work/asylum/asylum/Cargo.toml\n       \n       this may be fixable by adding `upstream-extensions/extensions/bloc/extensions/zed` to the `workspace.members` array of the manifest located at: /home/runner/work/asylum/asylum/Cargo.toml\n       Alternatively, to keep it out of the workspace, add the package to the `workspace.exclude` array, or add an empty `[workspace]` table to the package's manifest.\n       \n",
-  "version": "0.1.0"
+  "version": "0.1.1"
  },
  "blueberry-night-theme": {
   "error": "Error: extension manifest description must be more expressive than the name\n",
@@ -473,7 +473,7 @@
  },
  "dbt": {
   "error": "Error: failed to compile extension\n\nCaused by:\n    0: compiling Rust extension\n    1: failed to build extension error: current package believes it's in a workspace when it's not:\n       current:   /home/runner/work/asylum/asylum/upstream-extensions/extensions/dbt/Cargo.toml\n       workspace: /home/runner/work/asylum/asylum/Cargo.toml\n       \n       this may be fixable by adding `upstream-extensions/extensions/dbt` to the `workspace.members` array of the manifest located at: /home/runner/work/asylum/asylum/Cargo.toml\n       Alternatively, to keep it out of the workspace, add the package to the `workspace.exclude` array, or add an empty `[workspace]` table to the package's manifest.\n       \n",
-  "version": "0.1.2"
+  "version": "0.2.0"
  },
  "defold": {
   "error": "Error: failed to compile extension\n\nCaused by:\n    0: compiling Rust extension\n    1: failed to build extension error: current package believes it's in a workspace when it's not:\n       current:   /home/runner/work/asylum/asylum/upstream-extensions/extensions/defold/Cargo.toml\n       workspace: /home/runner/work/asylum/asylum/Cargo.toml\n       \n       this may be fixable by adding `upstream-extensions/extensions/defold` to the `workspace.members` array of the manifest located at: /home/runner/work/asylum/asylum/Cargo.toml\n       Alternatively, to keep it out of the workspace, add the package to the `workspace.exclude` array, or add an empty `[workspace]` table to the package's manifest.\n       \n",
@@ -554,10 +554,6 @@
  "ejentum-mcp": {
   "error": "Error: failed to compile extension\n\nCaused by:\n    0: compiling Rust extension\n    1: failed to build extension error: current package believes it's in a workspace when it's not:\n       current:   /home/runner/work/asylum/asylum/upstream-extensions/extensions/ejentum-mcp/Cargo.toml\n       workspace: /home/runner/work/asylum/asylum/Cargo.toml\n       \n       this may be fixable by adding `upstream-extensions/extensions/ejentum-mcp` to the `workspace.members` array of the manifest located at: /home/runner/work/asylum/asylum/Cargo.toml\n       Alternatively, to keep it out of the workspace, add the package to the `workspace.exclude` array, or add an empty `[workspace]` table to the package's manifest.\n       \n",
   "version": "0.2.0"
- },
- "electron-vue-theme": {
-  "error": "Error: extension manifest description must be more expressive than the name\n",
-  "version": "0.0.1"
  },
  "elixir": {
   "error": "Error: failed to compile extension\n\nCaused by:\n    0: compiling Rust extension\n    1: failed to build extension error: current package believes it's in a workspace when it's not:\n       current:   /home/runner/work/asylum/asylum/upstream-extensions/extensions/elixir/Cargo.toml\n       workspace: /home/runner/work/asylum/asylum/Cargo.toml\n       \n       this may be fixable by adding `upstream-extensions/extensions/elixir` to the `workspace.members` array of the manifest located at: /home/runner/work/asylum/asylum/Cargo.toml\n       Alternatively, to keep it out of the workspace, add the package to the `workspace.exclude` array, or add an empty `[workspace]` table to the package's manifest.\n       \n",
@@ -677,7 +673,7 @@
  },
  "fun-lang": {
   "error": "Error: failed to compile extension\n\nCaused by:\n    0: compiling Rust extension\n    1: failed to build extension error: current package believes it's in a workspace when it's not:\n       current:   /home/runner/work/asylum/asylum/upstream-extensions/extensions/fun-lang/editors/zed/Cargo.toml\n       workspace: /home/runner/work/asylum/asylum/Cargo.toml\n       \n       this may be fixable by adding `upstream-extensions/extensions/fun-lang/editors/zed` to the `workspace.members` array of the manifest located at: /home/runner/work/asylum/asylum/Cargo.toml\n       Alternatively, to keep it out of the workspace, add the package to the `workspace.exclude` array, or add an empty `[workspace]` table to the package's manifest.\n       \n",
-  "version": "0.1.6"
+  "version": "0.1.7"
  },
  "gcode": {
   "error": "Error: query folds.scm is not supported by Zed and should be removed\n",
@@ -1021,7 +1017,7 @@
  },
  "ltex": {
   "error": "Error: failed to compile extension\n\nCaused by:\n    0: compiling Rust extension\n    1: failed to build extension error: current package believes it's in a workspace when it's not:\n       current:   /home/runner/work/asylum/asylum/upstream-extensions/extensions/ltex/Cargo.toml\n       workspace: /home/runner/work/asylum/asylum/Cargo.toml\n       \n       this may be fixable by adding `upstream-extensions/extensions/ltex` to the `workspace.members` array of the manifest located at: /home/runner/work/asylum/asylum/Cargo.toml\n       Alternatively, to keep it out of the workspace, add the package to the `workspace.exclude` array, or add an empty `[workspace]` table to the package's manifest.\n       \n",
-  "version": "0.1.1"
+  "version": "0.2.0"
  },
  "lua": {
   "error": "Error: failed to compile extension\n\nCaused by:\n    0: compiling Rust extension\n    1: failed to build extension error: current package believes it's in a workspace when it's not:\n       current:   /home/runner/work/asylum/asylum/upstream-extensions/extensions/lua/Cargo.toml\n       workspace: /home/runner/work/asylum/asylum/Cargo.toml\n       \n       this may be fixable by adding `upstream-extensions/extensions/lua` to the `workspace.members` array of the manifest located at: /home/runner/work/asylum/asylum/Cargo.toml\n       Alternatively, to keep it out of the workspace, add the package to the `workspace.exclude` array, or add an empty `[workspace]` table to the package's manifest.\n       \n",
@@ -1033,7 +1029,7 @@
  },
  "mach": {
   "error": "Error: failed to compile extension\n\nCaused by:\n    0: compiling Rust extension\n    1: failed to build extension error: current package believes it's in a workspace when it's not:\n       current:   /home/runner/work/asylum/asylum/upstream-extensions/extensions/mach/Cargo.toml\n       workspace: /home/runner/work/asylum/asylum/Cargo.toml\n       \n       this may be fixable by adding `upstream-extensions/extensions/mach` to the `workspace.members` array of the manifest located at: /home/runner/work/asylum/asylum/Cargo.toml\n       Alternatively, to keep it out of the workspace, add the package to the `workspace.exclude` array, or add an empty `[workspace]` table to the package's manifest.\n       \n",
-  "version": "0.10.0"
+  "version": "0.11.0"
  },
  "magequery-lsp": {
   "error": "Error: failed to compile extension\n\nCaused by:\n    0: compiling Rust extension\n    1: failed to build extension info: syncing channel updates for 1.96-x86_64-unknown-linux-gnu\n       info: latest update on 2026-06-30 for version 1.96.1 (31fca3adb 2026-06-26)\n       info: downloading 5 components\n       warn: the missing active toolchain `1.96-x86_64-unknown-linux-gnu` has been auto-installed\n       warn: this might cause rustup commands to take longer time to finish than expected\n       info: you may opt out with `RUSTUP_AUTO_INSTALL=0` or `rustup set auto-install disable`\n        Downloading crates ...\n         Downloaded anyhow v1.0.103\n         Downloaded bitflags v2.13.0\n         Downloaded log v0.4.33\n         Downloaded leb128 v0.2.7\n         Downloaded quote v1.0.46\n         Downloaded smallvec v1.15.2\n         Downloaded serde_json v1.0.150\n         Downloaded syn v2.0.118\n          Compiling serde_core v1.0.228\n          Compiling proc-macro2 v1.0.106\n          Compiling zmij v1.0.21\n          Compiling unicode-ident v1.0.24\n          Compiling quote v1.0.46\n          Compiling serde_json v1.0.150\n          Compiling anyhow v1.0.103\n          Compiling hashbrown v0.17.1\n          Compiling equivalent v1.0.2\n          Compiling serde v1.0.228\n          Compiling bitflags v2.13.0\n          Compiling memchr v2.8.3\n          Compiling syn v2.0.118\n          Compiling itoa v1.0.18\n          Compiling semver v1.0.28\n          Compiling log v0.4.33\n          Compiling leb128 v0.2.7\n          Compiling unicode-xid v0.2.6\n          Compiling id-arena v2.3.0\n          Compiling smallvec v1.15.2\n          Compiling wasm-encoder v0.201.0\n          Compiling spdx v0.10.9\n          Compiling wit-bindgen-rust v0.22.0\n          Compiling unicode-segmentation v1.13.3\n          Compiling indexmap v2.14.0\n          Compiling wasmparser v0.201.0\n          Compiling heck v0.4.1\n          Compiling serde_derive v1.0.228\n          Compiling wit-bindgen-rust-macro v0.22.0\n          Compiling wit-bindgen-rt v0.22.0\n       error[E0463]: can't find crate for `std`\n         |\n         = note: the `wasm32-wasip2` target may not be installed\n         = help: consider downloading the target with `rustup target add wasm32-wasip2`\n       \n       For more information about this error, try `rustc --explain E0463`.\n       error: could not compile `serde_core` (lib) due to 1 previous error\n       warning: build failed, waiting for other jobs to finish...\n       \n",
@@ -1937,6 +1933,10 @@
  },
  "styx": {
   "error": "Error: failed to compile extension\n\nCaused by:\n    0: compiling Rust extension\n    1: failed to build extension error: current package believes it's in a workspace when it's not:\n       current:   /home/runner/work/asylum/asylum/upstream-extensions/extensions/styx/editors/zed-styx/Cargo.toml\n       workspace: /home/runner/work/asylum/asylum/Cargo.toml\n       \n       this may be fixable by adding `upstream-extensions/extensions/styx/editors/zed-styx` to the `workspace.members` array of the manifest located at: /home/runner/work/asylum/asylum/Cargo.toml\n       Alternatively, to keep it out of the workspace, add the package to the `workspace.exclude` array, or add an empty `[workspace]` table to the package's manifest.\n       \n",
+  "version": "0.1.0"
+ },
+ "super-lang": {
+  "error": "Error: failed to compile extension\n\nCaused by:\n    0: compiling Rust extension\n    1: failed to build extension error: current package believes it's in a workspace when it's not:\n       current:   /home/runner/work/asylum/asylum/upstream-extensions/extensions/super-lang/Cargo.toml\n       workspace: /home/runner/work/asylum/asylum/Cargo.toml\n       \n       this may be fixable by adding `upstream-extensions/extensions/super-lang` to the `workspace.members` array of the manifest located at: /home/runner/work/asylum/asylum/Cargo.toml\n       Alternatively, to keep it out of the workspace, add the package to the `workspace.exclude` array, or add an empty `[workspace]` table to the package's manifest.\n       \n",
   "version": "0.1.0"
  },
  "superhtml": {
